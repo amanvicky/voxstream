@@ -8,6 +8,6 @@ numpy>=1.24,<2
 scipy>=1.10
 pywin32>=306; sys_platform == "win32"
 psutil>=5.9
-fastapi>=0.110
+fastapi>=0.168.5
 uvicorn>=0.27
 websockets>=12.0
