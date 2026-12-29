@@ -1,0 +1,31 @@
+name: Bug report
+description: Report a problem with gaze correction, the virtual camera, or calibration
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Never attach microphone recordings or face images. Describe the
+        behaviour instead.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: How can it be reproduced?
+      description: Steps, lighting conditions, and meeting app if relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: hardware
+    attributes:
+      label: Hardware and environment
+      description: Operating system, Python version, camera model, CPU.
+    validations:
+      required: true

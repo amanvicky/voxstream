@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use VoxStream in your research or work, please cite it as below."
+title: "voxstream"
+authors:
+  - family-names: "Elugam"
+    given-names: "Aman"
+    alias: "amanvicky"
+repository-code: "https://github.com/amanvicky/voxstream"
+url: "https://github.com/amanvicky/voxstream"
+license: MIT
+abstract: "GPU-free real-time eye-gaze correction for audio calls, with a virtual camera and calibration wizard, running locally on ordinary laptop CPUs."
+keywords:
+  - computer-vision
+  - gaze-correction
+  - virtual-camera
+  - opencv
+  - accessibility

@@ -1,0 +1,18 @@
+name: Feature request
+description: Suggest an improvement to gaze correction, calibration, or compatibility
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: Note any privacy or CPU-performance implications - local-only, GPU-free operation is a hard requirement.
+    validations:
+      required: true
